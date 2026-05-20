@@ -1,0 +1,6 @@
+{
+  "name": "الوقت الحالي",
+  "description": "تطبيق ساعة ذكي ومُصمّم بشكل جمالي يعرض الوقت الحالي والتاريخ بدقة فائقة مع خيارات للتخصيص ومحاكاة ساعة ميكانيكية دقيقة لتعزيز أناقة المظهر.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
